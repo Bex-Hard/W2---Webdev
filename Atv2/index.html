@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avaliação de Livro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="form-card">
+      <h1>Avaliação de Livro</h1>
+      <p class="subtitle">Preencha os dados abaixo para registrar sua avaliação.</p>
+
+      <form id="bookReviewForm" novalidate>
+        <div class="form-grid">
+          <div class="left-column">
+            <div class="form-group">
+              <label for="reviewerName">Nome do avaliador</label>
+              <input
+                type="text"
+                id="reviewerName"
+                name="reviewerName"
+                maxlength="50"
+                placeholder="Digite seu nome"
+                required
+              />
+              <small class="error-message"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="reviewerEmail">Email do avaliador</label>
+              <input
+                type="email"
+                id="reviewerEmail"
+                name="reviewerEmail"
+                placeholder="Digite seu email"
+                required
+              />
+              <small class="error-message"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="bookName">Nome do livro</label>
+              <input
+                type="text"
+                id="bookName"
+                name="bookName"
+                maxlength="50"
+                placeholder="Digite o nome do livro"
+                required
+              />
+              <small class="error-message"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="score">Pontuação (0 a 10)</label>
+              <input
+                type="number"
+                id="score"
+                name="score"
+                min="0"
+                max="10"
+                step="1"
+                placeholder="Ex: 8"
+                required
+              />
+              <small class="error-message"></small>
+            </div>
+          </div>
+
+          <div class="right-column">
+            <div class="form-group form-group-textarea">
+              <label for="review">Crítica</label>
+              <textarea
+                id="review"
+                name="review"
+                maxlength="500"
+                placeholder="Escreva sua crítica sobre o livro"
+                required
+              ></textarea>
+              <div class="textarea-footer">
+                <small class="char-counter">0/500</small>
+                <small class="error-message"></small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="submit">Enviar avaliação</button>
+        </div>
+
+        <p id="successMessage" class="success-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
